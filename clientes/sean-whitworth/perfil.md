@@ -72,3 +72,27 @@ Perfil de marca para `/editar-reel`. Solo branding y reglas de edición: **nunca
 
 ## Caption de Instagram
 Al entregar cada reel, proponer el texto de la publicación siguiendo `captions-instagram.md`.
+
+## Estilos para alternar (que los reels no se vean iguales)
+Elegir uno por reel y alternar; el **estilo B es el que más le gustó** (dic. 2026): usarlo por defecto.
+
+### Estilo A: "clásico"
+- Título gancho en DM Serif blanco arriba de la cabeza; secciones con `title` serif.
+- Íconos `anim` en `style: badge` (fondo blanco, línea azul marino). Sin sonidos (`sfx` null en todo, `sfx.gain` 0.35).
+- Frases clave como cita arriba de la cabeza (ver arriba).
+
+### Estilo B: "dinámico" (preferido)
+- **Gancho en sans** (cita arriba de la cabeza, `quote: true`): 2-3 renglones cortos de 96 px que entran uno tras
+  otro (0.3 s), `y` 250 + 108 por renglón, con `sfx: "whoosh-simple"` en el primero. Empezar en `start` 0.06 o
+  más: un sonido antes de 0 se descarta.
+- **`steps`** (chips con flechas) arriba (`y` 280) para cualquier proceso que describa, 3 pasos de 1 palabra
+  sacados de sus palabras (ej. Discovery → Disclose → Divide), `size` 56, `color` `#00287F`, sin `highlight`
+  (el chip resaltado queda negro sobre azul y no se lee). Cada chip suena con un pop suave.
+- **Íconos `anim` en `style: line`** blancos (`color` y `accent` `#FFFFFF`), 1 o 2 por reel, con `sfx` "ding" en
+  uno solo.
+- Cita final arriba de la cabeza con `sfx: "swoosh"` y zoom lento de cámara (`zooms` 1.12 durante la cita).
+- **Sonidos:** unos 5-6 por reel, `sfx.gain` 0.5, nunca en los destacados (`emphSfx` null).
+
+### Íconos ya usados (no repetir en reels seguidos)
+- Reel "Hiding Money": money, search, lock. Reel "Debt": money. Reel "Emptying Bank Accounts": bell, chart.
+- Sin usar todavía: calendar, clock, chat, send, list, check, bulb, user, trophy, bolt, phone, mail, heart.
