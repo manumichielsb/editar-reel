@@ -104,3 +104,9 @@ Elegir uno por reel y alternar; el **estilo B es el que más le gustó** (dic. 2
 - Íconos `anim` arriba a la derecha sobre la pared: `x` 800, `y` 330, `size` 220.
 - Sin punch-ins fuertes (la fuente es 1080): zoom 1.0 / 1.1 (cy 0.32) y 1.08 en la cita final.
 - Chips de `steps` de 1-2 palabras, `size` 50 (con 3 chips largos no entran en el ancho).
+
+### Puntos de corte (Sean alarga el final de las palabras)
+- Whisper y `silencedetect` marcan el final de palabra demasiado temprano en Sean: el "-tion" de "litigation" o el
+  final de "matters" quedaban cortados. Antes de fijar cada `out`, medir el volumen cada 20 ms en el original
+  (RMS de ventanas de 320 muestras a 16 kHz) y cortar en el primer valle de menos de -35 dB después de la palabra,
+  sin agarrar la siguiente. Al final del reel, dejar que la última palabra se apague entera.
