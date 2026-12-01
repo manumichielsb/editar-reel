@@ -69,3 +69,6 @@ Perfil de marca para `/editar-reel`. Solo branding y reglas de edición: **nunca
 - Videos largos de Drive: bajarlos con
   `curl -L "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"` (el conector no
   sirve para archivos de cientos de MB). Requiere que el archivo esté compartido por link.
+
+## Caption de Instagram
+Al entregar cada reel, proponer el texto de la publicación siguiendo `captions-instagram.md`.
