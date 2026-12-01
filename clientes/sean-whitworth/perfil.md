@@ -95,4 +95,12 @@ Elegir uno por reel y alternar; el **estilo B es el que más le gustó** (dic. 2
 
 ### Íconos ya usados (no repetir en reels seguidos)
 - Reel "Hiding Money": money, search, lock. Reel "Debt": money. Reel "Emptying Bank Accounts": bell, chart.
-- Sin usar todavía: calendar, clock, chat, send, list, check, bulb, user, trophy, bolt, phone, mail, heart.
+- Reel "New Partner": list, clock. Reel "Children Involved": bulb, heart.
+- Sin usar todavía: calendar, chat, send, check, user, trophy, bolt, phone, mail.
+
+### Plano cerrado (Sean de saco azul, video 1080x1920 ya vertical)
+- La cara ocupa el tercio de arriba (y 170-780): **nada de texto arriba de la cabeza**. Gancho, citas y `steps` van
+  sobre el saco, debajo del mentón (`y` 850-880); se leen perfecto blanco sobre azul marino.
+- Íconos `anim` arriba a la derecha sobre la pared: `x` 800, `y` 330, `size` 220.
+- Sin punch-ins fuertes (la fuente es 1080): zoom 1.0 / 1.1 (cy 0.32) y 1.08 en la cita final.
+- Chips de `steps` de 1-2 palabras, `size` 50 (con 3 chips largos no entran en el ancho).
