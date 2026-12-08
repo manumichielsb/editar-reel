@@ -515,6 +515,18 @@ Recetas que funcionaron en las stories:
     nombres).
   - Elegir reseñas sobre la experiencia (trato, laboratorio, que no te apuren). Evitar las que prometen resultados
     médicos (p. ej. bajar de peso "permanently").
+- **Serie Before & After (8 dic 2026, 5 stories animadas):** basada en referencias de la persona.
+  - Composiciones:
+    - "real results" con dos marcos redondeados;
+    - "the search / the solution", con una búsqueda que se escribe y polaroids con cinta lima;
+    - editorial BEFORE/AFTER sobre crema con la lista de tratamientos;
+    - tarjetas superpuestas;
+    - CTA con miniaturas.
+  - Fotos: SOLO de la galería pública de la web (/injectables-and-filler-gallery/, /gallery-virtue-rf-microneedling/,
+    /gallery-skin-and-hair-treatments/, /gallery-body-contouring/), recortadas sin retocar. Nunca fotos de stock,
+    retoques ni marcas inventadas sobre la piel.
+  - La leyenda repite la de la galería: tratamiento y cantidad de sesiones. Siempre agregar "Results may vary."
+  - No usar resultados de Motus AZ+ ni de "laser facial" mientras siga suspendido.
 
 ## 9. Approved Designs
 Diseños aprobados: tienen prioridad sobre el Brand Kit y la web. Guardar acá la descripción (composición, fuentes,
