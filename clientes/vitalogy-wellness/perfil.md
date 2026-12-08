@@ -129,10 +129,13 @@ Nunca inventar testimonios ni atribuir frases a pacientes sin autorización.
 En el repo (solo branding):
 - `assets/logo-horizontal.png`: logo horizontal a color, fondo transparente, 1128x257. Sobre fondos claros.
 
+- `assets/logo-horizontal-fondo-oscuro.png`: isotipo a color + "VITALOGY" en rosa muy claro, fondo transparente,
+  806x173. **Solo sobre fondos oscuros o fotos oscuras**: sobre blanco, el texto no se ve.
+- `assets/logo-vertical.jpg`: logo apilado (isotipo arriba, texto abajo), fondo blanco, 2000x2000. Para piezas
+  cuadradas o centradas sobre blanco. No tiene transparencia: no ponerlo sobre fotos.
+
 Faltan (pedir):
-- logo isotipo solo (la "V" en el octógono) en PNG transparente; está en Canva;
-- versión del logo para fondos oscuros (blanca o monocromo), si existe. En los diseños de Black Friday el logo
-  aparece en blanco: pedir ese archivo; no inventarlo recoloreando el logo;
+- isotipo solo (la "V" en el octógono) en PNG transparente; está en Canva;
 - licencia comercial de Breathing (ver Tipografías).
 
 **Google Drive (recursos privados):** carpeta de Vitalogy compartida por la persona. Pedir el link en cada sesión:
@@ -293,9 +296,22 @@ SEO local:
 - Variar destinos según el objetivo (pedido de Ellen): treatment pages, monthly specials, shop, skincare,
   supplements, financing, quizzes, before & after, blog, appointment, eventos.
 - Verificar que cada URL exista. Nunca inventar links.
-- Verificadas: `https://vitalogywellness.com/` y `https://vitalogywellness.com/appointment/` (dadas por la persona).
-- Existen en el menú, pero falta la URL exacta: Specials, Giveaway, Financing, Shop, Gallery, Reviews. Pedirla
-  antes de usarla.
+- Verificadas (dadas por la persona, 8 dic 2026):
+
+  | Objetivo | URL |
+  |---|---|
+  | Home | https://vitalogywellness.com/ |
+  | Pedir turno | https://vitalogywellness.com/appointment/ |
+  | Specials / promos y RSVP de Walk-In Days | https://vitalogywellness.com/specials/ |
+  | Tienda online (skincare y suplementos) | https://www.farahsultanmdshop.com/ |
+  | Financiación PatientFi | https://vitalogywellness.com/services/patientfi/ |
+  | Financiación Cherry | https://vitalogywellness.com/services/cherry-financing/ |
+  | Giveaway / sorteo | https://vitalogywellness.com/register-to-win/ |
+  | Newsletter | https://vitalogywellness.com/join-our-newsletter/ |
+
+- La tienda está en otro dominio (farahsultanmdshop.com), con el nombre de Dr. Sultan.
+- Pendientes: páginas individuales de tratamientos, Gallery (before & after), Reviews y blog. Pedirlas antes de
+  usarlas.
 - Si una story necesita link, indicarlo aparte para que la persona lo agregue a mano.
 
 ### Flujo de producción (cada pieza)
@@ -332,9 +348,9 @@ Nunca entregar solo código, ideas, wireframes ni instrucciones para Canva: piez
   - Comprehensive Lab Testing · Healthy Aging · Personalized Wellness Programs
 - **Skincare & supplements:** Vitalogy skincare · Vital Bile · Resveratrol DTX · otros de la tienda online.
 - **Laser hair removal:** Motus AZ+ Laser Hair Removal · pigmentation/dark spots con el mismo equipo.
-- **Vistos en la web/diseños, no estaban en la lista original (confirmar antes de usar):** Xeomin, RHA Fillers,
-  Radiesse, Restylane Refyne, SkinPen Microneedling (con o sin exosomes), Custom Facials, Glow Facials,
-  Dermaplaning, Dark Spot Treatments / IPL, Immune Support IV Therapy.
+- **También vigentes (confirmado por la persona el 8 dic 2026):** Xeomin, RHA Fillers, Radiesse, Restylane Refyne,
+  SkinPen Microneedling (con o sin exosomes), Custom Facials, Glow Facials, Dermaplaning, Dark Spot Treatments /
+  IPL, Immune Support IV Therapy. Excepción: los Dark Spot Treatments que dependen del Motus AZ+ siguen suspendidos.
 
 ### Restricciones permanentes
 - **Dysport:**
@@ -386,7 +402,7 @@ piezas nuevas hasta que la persona confirme.
 | Promo | Condiciones exactas |
 |---|---|
 | Gift Card Special | Buy a $100 Gift Card, get a $50 Bonus Gift Card FREE · Limit one per person |
-| Products Special | All Vital Products 15% OFF (código VITAL15 en el diseño de Canva; confirmar) |
+| Products Special | All Vital Products 15% OFF · código **VITAL15** (confirmado) |
 | Facial Special | Buy one, get one 50% OFF |
 | Dermaplaning Special | Buy one, get one 50% OFF |
 | CO2 Laser Special | For glowing holiday skin: $100 OFF one treatment with Dr. Sultan |
@@ -394,12 +410,29 @@ piezas nuevas hasta que la persona confirme.
 Desde el 17/12 hasta el 23/12/2026. En Canva también aparece como "5 Days of Christmas Deals, December 17-23"
 (5 promos): confirmar el nombre final.
 
-**"Make Spirits Bright"** (IG): "For a limited time only, starting December 8, 2026. Purchase a $100 Aspire Gift
-Certificate for only $75*. *Terms and conditions apply." Fecha de fin no visible: **confirmar** antes de usarla.
+**"Make Spirits Bright"** (Aspire gift certificate): **no usar**, por indicación de la persona (8 dic 2026).
 
-**Próximo / en preparación (Canva, confirmar antes de publicar):** "2027 Injectable Walk-In Days" con Dr. Farah T.
-Sultan, 9 AM-12 PM, viernes. Fechas legibles en la miniatura: Jan 22, Feb 5, Mar 5, Apr 23, May 7, Jun 11, Jul 16,
-Aug 20, Sep 17, Oct 29, Nov 12, Dec 3. Pedir el diseño final para confirmarlas.
+**2027 Injectable Walk-In Days** (evento recurrente, confirmado en vitalogywellness.com/specials/):
+- "Join us for our monthly walk-in Injectable events with Dr. Farah T. Sultan." · **9 AM – 12 PM**, siempre viernes.
+- RSVP en https://vitalogywellness.com/specials/ ("RSVP Today"). Cierre del diseño: "Mark Your Calendar!".
+
+| Fecha | Tema |
+|---|---|
+| Fri, Jan 22, 2027 | — |
+| Fri, Feb 5, 2027 | Wear red for Heart Month & Valentine's |
+| Fri, Mar 5, 2027 | — |
+| Fri, Apr 23, 2027 | — |
+| Fri, May 7, 2027 | — |
+| Fri, Jun 11, 2027 | — |
+| Fri, Jul 16, 2027 | — |
+| Fri, Aug 20, 2027 | — |
+| Fri, Sep 17, 2027 | Cowboy attire |
+| Fri, Oct 29, 2027 | Halloween |
+| Fri, Nov 12, 2027 | — |
+| Fri, Dec 3, 2027 | — |
+
+Comprobé que las 12 fechas caen viernes. Los recordatorios de cada fecha van como story: "Walk-In Injectable Day this
+Friday", con link al RSVP. Las promos de inyectables de cada mes cambian: no asumir precios.
 
 **Vencidas (no reutilizar):**
 - Black Friday Deals (Nov 23-30, 2026: Buy a $100 Gift Card, get a $50 bonus, código GET50);
@@ -430,6 +463,7 @@ Notas de la persona o de Ellen, con fecha. Lo más reciente manda.
 |---|---|---|
 | 2026-12-08 | Persona | Perfil creado. Evitar tarjetas repetitivas y composiciones-plantilla; alternar estilos. |
 | 2026-12-08 | Persona | Envió IG, proyectos de Canva, páginas del equipo y Specials de la web, fuente Breathing y la carpeta de Drive. |
+| 2026-12-08 | Persona | "Make Spirits Bright": no usar. VITAL15 confirmado. Todos los tratamientos extra de la web siguen vigentes. Envió las URLs de Specials, la tienda, PatientFi, Cherry, el sorteo y el newsletter, los logos (vertical y para fondo oscuro) y el calendario 2027 de Walk-In Days. |
 
 ---
 
