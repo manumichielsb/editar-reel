@@ -309,6 +309,17 @@ SEO local:
   | Giveaway / sorteo | https://vitalogywellness.com/register-to-win/ |
   | Newsletter | https://vitalogywellness.com/join-our-newsletter/ |
 
+- Agregadas el 8 dic 2026 (respondieron 200):
+
+  | Objetivo | URL |
+  |---|---|
+  | Testosterone Therapy for Women | https://vitalogywellness.com/services/testosterone-therapy-for-women/ |
+  | Female BHRT Hormone Quiz | https://vitalogywellness.com/female-hormone-quiz/ |
+  | Male Hormone Quiz | https://vitalogywellness.com/male-hormone-quiz/ |
+  | Weight Loss Quiz | https://vitalogywellness.com/weight-loss-quiz/ |
+
+- **Hay dos dominios con el mismo contenido:** vitalogywellness.com (principal) y vitalogywellnessandmedspa.com. En las
+  piezas usar el principal.
 - La tienda está en otro dominio (farahsultanmdshop.com), con el nombre de Dr. Sultan.
 - Pendientes: páginas individuales de tratamientos, Gallery (before & after), Reviews y blog. Pedirlas antes de
   usarlas.
@@ -447,7 +458,20 @@ composiciones y destinos de links.
 
 | Fecha | Formato | Tema | CTA / link |
 |---|---|---|---|
-| — | — | — | — |
+| 2026-12-08 | 3 stories | Testosterone therapy for women: hook con retrato, señales (lista numerada), "Made here. Managed by your physician." + CTA | /services/testosterone-therapy-for-women/ |
+| 2026-12-08 | 3 stories | Female Hormone Quiz: intro con foto en arco, pregunta 2 con espacio para encuesta, CTA "If you answered yes" | /female-hormone-quiz/ |
+
+Series pedidas para seguir: **before/afters, reviews y quizzes** (Male Hormone Quiz, Weight Loss Quiz).
+
+Recetas que funcionaron en las stories:
+- Composiciones alternadas: foto arriba + panel blanco con radio, tipográfica sobre tinte lavanda `#F6F1F7`,
+  fondo `#4C4768` con foto enmarcada, foto en arco. Títulos en DM Serif Display, con la palabra clave en itálica
+  `#9B5780` (o `#D2C1D4` sobre oscuro). Eyebrow en versalitas espaciadas. Lima solo en detalles (línea, viñetas, curva).
+- Pregunta de quiz sola y grande, con unos 400 px libres debajo para el sticker de encuesta.
+- Disclaimer chico en las piezas médicas: "Educational only; not medical advice. … Results may vary."
+- Evitar "natural, safe" aunque lo diga la web (YMYL): usar "may", "some women", "lab work".
+- Fuente HTML de cada pieza: `~/reel-edits/vitalogy-wellness/disenos/<fecha>-<tema>/a/stories.html` (local).
+  Render: `clientes/herramientas/render_stories.js`.
 
 ## 9. Approved Designs
 Diseños aprobados: tienen prioridad sobre el Brand Kit y la web. Guardar acá la descripción (composición, fuentes,
@@ -474,5 +498,10 @@ Notas de la persona o de Ellen, con fecha. Lo más reciente manda.
   - "HydraFacial, Pixel CO2, Helix, Virtue RF, PRX DermPerfexion, Exilis Ultra 360, Vanquish ME, Cellutone"
   - "Dysport, Restylane Kysse, Sculptra, DE|RIVE, Motus AZ+, GLP-1, BHRT, IV nutrition, Vital Bile, Resveratrol DTX"
 - Clips grandes: link de Drive compartido + curl desde `drive.usercontent.google.com` (ver CLAUDE.md).
-- La web vitalogywellness.com está detrás de Cloudflare (WP Engine) y bloquea el servidor de la nube: no se puede
-  investigar desde acá. Pedir capturas, PDFs o textos de las páginas que hagan falta.
+- Web: el 8 dic 2026 a la tarde ya cargaba con curl desde la nube (hosts permitidos en el entorno: vitalogywellness.com
+  y vitalogywellnessandmedspa.com). A la mañana Cloudflare la había bloqueado: si vuelve a pasar, pedir capturas. No
+  forzar el acceso.
+- El menú de la web lista además: "Meet our FDN-P", "Wellness Coordinator", "Brook - Dietician" (proveedora en el
+  formulario de turnos), O-Shot & Femilift, P-Shot & Acoustic Wave, NAD Therapy, guías gratuitas (Nutrition Guide,
+  Burp Test), Skinbetter Science y Obagi, galerías por categoría, Video Testimonials y Blog. Confirmar con la persona
+  antes de atribuir tratamientos a esas personas.
