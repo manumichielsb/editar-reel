@@ -472,6 +472,20 @@ Recetas que funcionaron en las stories:
 - Evitar "natural, safe" aunque lo diga la web (YMYL): usar "may", "some women", "lab work".
 - Fuente HTML de cada pieza: `~/reel-edits/vitalogy-wellness/disenos/<fecha>-<tema>/a/stories.html` (local).
   Render: `clientes/herramientas/render_stories.js`.
+- **Las stories se entregan ANIMADAS, en MP4** (pedido de la persona, 8 dic 2026). Si se pide, también el PNG fijo.
+  - Movimiento:
+    - títulos palabra por palabra (subida suave de 34 px);
+    - eyebrow, párrafos, viñetas y listas de a uno (0.3 s entre ítems);
+    - panel que sube y foto con zoom lento (1.12 → 1);
+    - curva lima que se dibuja y "?" con un pop suave;
+    - logo que aparece al final.
+  - Elegante, nada exagerado.
+  - Duración de 6 a 9 s según el texto (todo visible por lo menos 2.5 s antes del final). Sin audio: la persona agrega
+    música en IG si quiere.
+  - Cómo se hace: CSS animations en el mismo HTML, `window.DUR` con la duración de cada story, y render cuadro por
+    cuadro con `clientes/herramientas/render_stories_video.js` (30 fps, H.264, unos 15 s por story).
+  - Ojo: si una foto no cubre todo el fondo, extenderla detrás del panel que sube, para que no aparezca un bloque vacío
+    en el primer cuadro.
 
 ## 9. Approved Designs
 Diseños aprobados: tienen prioridad sobre el Brand Kit y la web. Guardar acá la descripción (composición, fuentes,
