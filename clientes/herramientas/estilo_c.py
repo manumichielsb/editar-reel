@@ -37,10 +37,11 @@ css = faces + f"""
 .cap .pill{{background:none!important;padding:0!important;box-shadow:none!important}}
 .cap .w.e{{font-family:{S}!important;font-style:italic!important;font-weight:600!important;color:#fff!important;
   text-transform:none!important;letter-spacing:0!important;line-height:.9}}
+.ec-clip{{position:absolute;inset:0}}
 .ec{{position:absolute;box-sizing:border-box}}
 .ec-eb{{font-family:'Montserrat',sans-serif;font-weight:700;font-size:24px;letter-spacing:.22em;
   text-transform:uppercase;color:var(--ec-ink)}}
-.ec-label{{right:100px;max-width:560px;background:var(--ec-cream);border:2px solid var(--ec-ink);border-radius:22px;
+.ec-label{{right:100px;max-width:800px;white-space:nowrap;background:var(--ec-cream);border:2px solid var(--ec-ink);border-radius:22px;
   padding:20px 30px 22px;box-shadow:0 18px 44px rgba(0,0,0,.30)}}
 .ec-label .ec-tt{{font-family:{S};font-weight:600;font-size:66px;line-height:1.0;color:var(--ec-ink);margin-top:8px}}
 .ec-label .ec-sb{{font-family:'Montserrat',sans-serif;font-weight:500;font-size:25px;color:var(--ec-gray);margin-top:6px}}
@@ -70,7 +71,7 @@ def rich(t):  # *palabra* -> <em>
 divs, tw = [], []
 for i, c in enumerate(cfg['cards']):
     cid, s, e = f'ec{i}', c['start'], c['end']
-    attrs = f'id="{cid}" class="clip ec ec-{c["type"]}" data-start="{s:.3f}" data-duration="{e - s:.3f}" data-track-index="7"'
+    attrs = f'id="{cid}" class="clip ec-clip" data-start="{s:.3f}" data-duration="{e - s:.3f}" data-track-index="7"'
     st = f'top:{c["y"]}px'
     eb = f'<div class="ec-eb">✦ {html.escape(c["eyebrow"])}</div>' if c.get('eyebrow') else ''
     if c['type'] == 'label':
@@ -83,20 +84,20 @@ for i, c in enumerate(cfg['cards']):
                  (f'<div class="ec-sb">{html.escape(c["sub"])}</div>' if c.get('sub') else '') + '</div>')
     elif c['type'] == 'chips':
         inner = ''.join(f'<div class="ec-chip" id="{cid}c{j}">✦ {html.escape(t)}</div>' for j, (t, _) in enumerate(c['items']))
-    divs.append(f'<div {attrs} style="{st}">{inner}</div>')
+    divs.append(f'<div {attrs}><div id="{cid}i" class="ec ec-{c["type"]}" style="{st}">{inner}</div></div>')
     if c['type'] == 'chips':
         for j, (_, t0) in enumerate(c['items']):
-            tw.append(f'tl.fromTo("#{cid}c{j}",{{autoAlpha:0,x:30}},{{autoAlpha:1,x:0,duration:.45,ease:"power3.out"}},{t0:.3f});')
+            tw.append(f'tl.fromTo("#{cid}c{j}",{{opacity:0,x:30}},{{opacity:1,x:0,duration:.45,ease:"power3.out"}},{t0:.3f});')
     elif c['type'] == 'banner':
-        tw.append(f'tl.fromTo("#{cid}",{{autoAlpha:0,y:24,scale:.96}},{{autoAlpha:1,y:0,scale:1,duration:.55,ease:"power3.out"}},{s:.3f});')
-        tw.append(f'tl.fromTo("#{cid} .ec-big",{{autoAlpha:0,y:18}},{{autoAlpha:1,y:0,duration:.5,ease:"power2.out"}},{s + .2:.3f});')
+        tw.append(f'tl.fromTo("#{cid}i",{{opacity:0,y:24,scale:.96}},{{opacity:1,y:0,scale:1,duration:.55,ease:"power3.out"}},{s:.3f});')
+        tw.append(f'tl.fromTo("#{cid} .ec-big",{{opacity:0,y:18}},{{opacity:1,y:0,duration:.5,ease:"power2.out"}},{s + .2:.3f});')
     elif c['type'] == 'step':
-        tw.append(f'tl.fromTo("#{cid}",{{autoAlpha:0,x:-40}},{{autoAlpha:1,x:0,duration:.45,ease:"power3.out"}},{s:.3f});')
+        tw.append(f'tl.fromTo("#{cid}i",{{opacity:0,x:-40}},{{opacity:1,x:0,duration:.45,ease:"power3.out"}},{s:.3f});')
         tw.append(f'tl.fromTo("#{cid} .ec-num",{{scale:.4}},{{scale:1,duration:.5,ease:"back.out(2)"}},{s + .05:.3f});')
     else:
-        tw.append(f'tl.fromTo("#{cid}",{{autoAlpha:0,y:12}},{{autoAlpha:1,y:0,duration:.45,ease:"power2.out"}},{s:.3f});')
+        tw.append(f'tl.fromTo("#{cid}i",{{opacity:0,y:12}},{{opacity:1,y:0,duration:.45,ease:"power2.out"}},{s:.3f});')
     if not c.get('hold'):
-        tw.append(f'tl.to("#{cid}",{{autoAlpha:0,duration:.25,ease:"power1.in"}},{e - .27:.3f});')
+        tw.append(f'tl.to("#{cid}i",{{opacity:0,duration:.25,ease:"power1.in"}},{e - .27:.3f});')
 
 h = h.replace('</style>', css + '</style>', 1)
 h = h.replace('<div class="layer" id="z8">', '<div class="layer" id="ec-layer">' + ''.join(divs) + '</div><div class="layer" id="z8">', 1)
