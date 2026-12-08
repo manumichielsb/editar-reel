@@ -28,6 +28,10 @@ Activar: `bash clientes/usar.sh vitalogy-wellness` y aplicar `reel-defaults.json
 | Email | rsvp@vitalogywellness.com |
 | Web | https://vitalogywellness.com/ |
 | Turnos | https://vitalogywellness.com/appointment/ |
+| Instagram | @vitalogymedicalspa (cuenta verificada) · bio: "Aesthetics, Weight Loss & Wellness in Homewood AL / Dr. Farah T. Sultan / Skin Services \| Injectables \| Laser Hair Removal \| RF Microneedling" · link en bio: linktr.ee (Linktree de Vitalogy) |
+| Highlights de IG | Specials · Services · Wellness · Weight Loss · Dr. Sultan · Enter to WIN |
+| Facebook | páginas "Farah Sultan" y "Vitalogy Medical Spa" |
+| Menú de la web | Welcome · Specials · Giveaway · Functional Medicine · Med-Spa · Financing · Shop · Gallery · Reviews · Appointment · Contact |
 | Idioma | inglés estadounidense, todo el contenido |
 
 ### Posicionamiento
@@ -38,12 +42,16 @@ calidez humana y tecnología estética avanzada.
 No es un salón de belleza ni un med spa genérico.
 
 ### Equipo (verificar cargos antes de atribuir tratamientos)
-| Persona | Rol conocido |
-|---|---|
-| Dr. Farah T. Sultan | Founder & Medical Director |
-| Sydney | Tratamientos estéticos, incluido HydraFacial y algunos láser; Laser Hair Removal |
-| Nataliya | Tratamientos estéticos y láser; Laser Hair Removal |
-| Anna | Recepción y atención al paciente |
+Fuente: páginas del equipo en vitalogywellness.com (capturas del 8 dic 2026).
+
+| Persona | Cargo oficial | Servicios que la web le atribuye |
+|---|---|---|
+| Dr. Farah T. Sultan | Founder & Medical Director | Consultas, medicina funcional, inyectables, Pixel CO2 (según diseños) |
+| Sydney Whitlock, LE | Lead Esthetician and Laser Practitioner (7 años de esteticista, 5 en Vitalogy) | Custom Facials, HydraFacial, Glow Facials (no downtime), Dark Spot Treatments / IPL, SkinPen Microneedling; Laser Hair Removal |
+| Nataliya Russo, LE | Master Esthetician and Laser Practitioner (17 años de experiencia) | Custom Facials, HydraFacial, Glow Facials, Dark Spot Treatments, SkinPen Microneedling con o sin growth factors (exosomes), Virtue RF Microneedling, Chemical Peeling; Laser Hair Removal |
+| Anna Bannister | Wellness Concierge (más de 6 años en el equipo) | Recibe a pacientes nuevos y les explica los Wellness Programs; trabaja junto a Dr. Sultan |
+
+- Escribir los nombres con su credencial cuando corresponda: "Sydney Whitlock, LE", "Nataliya Russo, LE".
 
 - No atribuir todos los procedimientos a Dr. Sultan. Nombrar al equipo con naturalidad cuando aparece.
 - Mostrar experiencia médica y la personalidad y calidez del equipo.
@@ -68,7 +76,7 @@ No es un salón de belleza ni un med spa genérico.
 ### Tipografías (Brand Kit de Canva)
 | Rol | Fuente | Notas |
 |---|---|---|
-| Title | **Breathing** (script firma, fina) | De Canva, licencia propia: no está en Google Fonts. Pedir el archivo .otf/.ttf. Mientras tanto, para títulos usar serif itálica (DM Serif Display Italic). No reemplazar Breathing por otra script sin aprobación. |
+| Title | **Breathing** (script firma, de DIN Studio) | El archivo recibido es la versión **"Personal Use Only"**: su licencia prohíbe el uso comercial (multa de 10x la licencia corporativa). Hasta que se compre la licencia comercial en din-studio.com, NO usarla en piezas renderizadas por Claude. Canva sí la licencia para diseños hechos dentro de Canva. Mientras tanto: serif itálica (DM Serif Display Italic). No reemplazar Breathing por otra script sin aprobación. El archivo nunca va al repo. |
 | Subtitle / textos | **Montserrat** | Disponible (OFL). Pesos 400-600 para texto, 700 para títulos cortos. |
 | Heading, Subheading, Body, Quote, Caption | sin definir en el kit | Default: Montserrat. Quote en Montserrat Italic. |
 
@@ -123,10 +131,22 @@ En el repo (solo branding):
 
 Faltan (pedir):
 - logo isotipo solo (la "V" en el octógono) en PNG transparente; está en Canva;
-- versión del logo para fondos oscuros (blanca o monocromo), si existe. No inventarla recoloreando el logo;
-- archivo de la fuente Breathing.
+- versión del logo para fondos oscuros (blanca o monocromo), si existe. En los diseños de Black Friday el logo
+  aparece en blanco: pedir ese archivo; no inventarlo recoloreando el logo;
+- licencia comercial de Breathing (ver Tipografías).
 
-Fuera del repo (privado, en esta sesión en `~/reel-assets/vitalogy-wellness/`; la fuente es Google Drive):
+**Google Drive (recursos privados):** carpeta de Vitalogy compartida por la persona. Pedir el link en cada sesión:
+no se guarda en el repo porque **el repo es público**. Subcarpetas vistas el 8 dic 2026:
+- "Spa Uploads for Ellen"
+- "2026 Dr Farah T Sultan Images"
+- "Feb 2026"
+- "August 2026"
+- "September 2025" (con "Photos")
+
+Se lee con el conector de Google Drive. Los archivos grandes se bajan con curl si están compartidos por link.
+
+Fuera del repo (privado, en esta sesión en `~/reel-assets/vitalogy-wellness/`):
+- `fonts/`: Breathing "Personal Use Only" (no usar en piezas comerciales sin licencia).
 - `fotos/`: 9 fotos reales recibidas:
   - Dr. Sultan: retrato con cardigan rojo, consultas (sillón, sofá con iPad, bata x2), weight management con laptop;
   - HydraFacial con Sydney;
@@ -146,10 +166,43 @@ Fuera del repo (privado, en esta sesión en `~/reel-assets/vitalogy-wellness/`; 
 - Las fotos ya traen calidez: no aplicar filtros fuertes. Solo encuadre, luz, contraste y color naturales.
 - Los colores fuertes de la ropa conviven mejor con `#4C4768` y blanco que con malva o lima al lado.
 
-### Pendiente de relevar (falta acceso)
-Estilo de historias educativas, eventos, flyers y campañas estacionales, jerarquía tipográfica de diseños
-previos. No pude abrir la web (el firewall Cloudflare bloquea servidores en la nube) ni Instagram. Pedir capturas
-o exportaciones de diseños aprobados → ver sección 9.
+### Lo que muestran los diseños aprobados (Canva, web e IG, capturas del 8 dic 2026)
+- **Promos mensuales y de temporada (formato apaisado y feed):**
+  - logo horizontal arriba al centro;
+  - foto recortada de Dr. Sultan (o de quien hace el tratamiento) a un costado;
+  - título en serif display condensada: primera línea en ciruela muy oscuro (casi `#2E3054`), segunda en `#9B5780`;
+  - caja de oferta blanca con radio grande y borde fino `#9B5780`, nombre del tratamiento en serif oscuro;
+  - el precio va en una píldora lavanda (`#D2C1D4` claro) o verde lima claro (para "FREE" o el mejor beneficio);
+  - legales en una banda clara: "Offer expires … and cannot be combined with other promotions for the same service.";
+  - fondos de temporada fotográficos (pinos, esferas rosa-dorado, moños violeta).
+- **Flash sales / Holiday:**
+  - "Gift Card", "Products" o "Facial" en serif negrita ciruela + "Special" en serif itálica lima;
+  - recuadro crema con "BUY ONE, GET ONE" en versalitas espaciadas;
+  - "50% OFF" en ciruela/lima;
+  - cinta inferior "Valid December 17 through December 23".
+- **Black Friday:** fondo oscuro ciruela-negro, "BLACK FRIDAY DEALS" en serif condensada blanca, tarjeta blanca de
+  gift card con precios en serif, logo blanco. Una variante tipográfica con letras negras grandes sobre lavanda.
+- **Eventos (Walk-In Injectable Days):**
+  - "Walk-In Days" en script;
+  - horario en píldora con ícono de calendario;
+  - grilla de fechas (mes en versalitas + día), con pequeños íconos temáticos por mes;
+  - foto de Dr. Sultan.
+- **Before & After:** logo arriba, dos fotos lado a lado, leyenda chica abajo ("Before and After 3 Months of
+  Restylane refyne in the lips"). Sin texto encima de las caras.
+- **Reels del feed:** hooks en texto blanco con sombra, arriba del cuadro, en sans semibold de 2-4 líneas, por ejemplo:
+  - "POV: When patients walk straight in without checking in at the front desk";
+  - "When your body is giving you 47 different symptoms but your lab results say you're the picture of health";
+  - "You don't have to be in menopause to have a hormone imbalance…".
+
+  Tono humano, con humor suave y situaciones reales. Son los que más views tienen (110K-152K).
+- **Otros:** reviews de Google con QR, fotos del equipo en situaciones reales (incluida la obra del nuevo local con
+  cascos), anuncio "Make Spirits Bright" (gift certificate, fondo crema con nieve, serif fina + versalitas espaciadas).
+- **Web:** Montserrat light en `#7F5A85`/`#4C4768`, fondos gris muy claro, fotos con marco fino violeta, botón
+  "Join our Email List" en lima.
+
+**Lectura:** la marca usa mucho la serif display (Canva) además de Montserrat. Para piezas estáticas se puede usar
+una serif condensada parecida (p. ej. DM Serif Display) en títulos de promos. Para no repetir siempre la misma
+plantilla, alternar con composiciones más editoriales y limpias (pedido de la persona).
 
 ### Video: estilo C "Editorial cards" adaptado a Vitalogy
 Base general en `clientes/estilos/estilo-c-editorial.md`. Adaptación:
@@ -240,8 +293,10 @@ SEO local:
 - Variar destinos según el objetivo (pedido de Ellen): treatment pages, monthly specials, shop, skincare,
   supplements, financing, quizzes, before & after, blog, appointment, eventos.
 - Verificar que cada URL exista. Nunca inventar links.
-- Verificadas hasta ahora: solo `https://vitalogywellness.com/` y `https://vitalogywellness.com/appointment/`
-  (dadas por la persona). Las demás: pedirlas o verificarlas antes de usarlas.
+- Verificadas: `https://vitalogywellness.com/` y `https://vitalogywellness.com/appointment/` (dadas por la persona).
+- Existen en el menú, pero falta la URL exacta: Specials, Giveaway, Financing, Shop, Gallery, Reviews. Pedirla
+  antes de usarla.
+- Si una story necesita link, indicarlo aparte para que la persona lo agregue a mano.
 
 ### Flujo de producción (cada pieza)
 1. Cargar este perfil.
@@ -277,6 +332,9 @@ Nunca entregar solo código, ideas, wireframes ni instrucciones para Canva: piez
   - Comprehensive Lab Testing · Healthy Aging · Personalized Wellness Programs
 - **Skincare & supplements:** Vitalogy skincare · Vital Bile · Resveratrol DTX · otros de la tienda online.
 - **Laser hair removal:** Motus AZ+ Laser Hair Removal · pigmentation/dark spots con el mismo equipo.
+- **Vistos en la web/diseños, no estaban en la lista original (confirmar antes de usar):** Xeomin, RHA Fillers,
+  Radiesse, Restylane Refyne, SkinPen Microneedling (con o sin exosomes), Custom Facials, Glow Facials,
+  Dermaplaning, Dark Spot Treatments / IPL, Immune Support IV Therapy.
 
 ### Restricciones permanentes
 - **Dysport:**
@@ -299,14 +357,54 @@ Nunca entregar solo código, ideas, wireframes ni instrucciones para Canva: piez
 ---
 
 ## 7. Active Promotions [TEMPORAL]
-Ninguna cargada. Reglas:
+Reglas:
 - Nunca reutilizar precios, descuentos, fechas ni promos anteriores como vigentes. No inventar ofertas.
-- Cada promo se carga acá con: nombre, condiciones exactas, precio, fecha de inicio, **fecha de vencimiento**,
-  link y quién la aprobó (la persona o Ellen). Vencida → mover a Content History.
+- Cada promo se carga con: nombre, condiciones exactas, precio, fecha de inicio, **fecha de vencimiento**, link y
+  quién la aprobó (la persona o Ellen). Vencida → mover a Content History.
+- **Antes de usar una promo, revisar la fecha de hoy contra "Hasta".**
 
-| Promo | Condiciones | Desde | Hasta | Link | Aprobó |
-|---|---|---|---|---|---|
-| — | — | — | — | — | — |
+Fuente: página Specials de la web, diseños de Canva e Instagram (capturas del 8 dic 2026). Publicadas por el cliente.
+
+**November & December Specials** (vencen 12/31/2026). Legal obligatorio: *"Offer expires 12/31/2026 and cannot be
+combined with other promotions for the same service."* Web: "Featured specials expire 12/31/2026 and cannot be
+combined with other promotions for the same service or product."
+
+| Promo | Condiciones exactas | Hasta |
+|---|---|---|
+| Dysport | 200 Units for $599 (sin mencionar Galderma) | 12/31/2026 |
+| Xeomin | 50 Units for $499 | 12/31/2026 |
+| Injectable Savings: Restylane, RHA Fillers and Radiesse | $50 OFF 1 syringe · $150 OFF 2 syringes · Buy 3 syringes, get the 4th FREE | 12/31/2026 |
+| Sculptra Savings | $50 OFF 1 vial · $150 OFF 2 vials · Buy 3 vials, get the 4th FREE | 12/31/2026 |
+| Immune Support IV Therapy | 15% OFF | 12/31/2026 |
+| Save 15% On Treatment Packages | Microneedling packages of 3 · Virtue RF Microneedling packages of 3 · PRX packages of 4 or 5 · HydraFacial packages of 3 · ~~Motus AZ+ packages of 6 or more~~ | 12/31/2026 |
+
+⚠ El paquete Motus AZ+ figura en la promo de la web, pero el equipo está suspendido (sección 6): **no incluirlo** en
+piezas nuevas hasta que la persona confirme.
+
+**Holiday Flash Sale: "December 17 to 23 Only"**. Cinta: "Valid December 17 through December 23".
+
+| Promo | Condiciones exactas |
+|---|---|
+| Gift Card Special | Buy a $100 Gift Card, get a $50 Bonus Gift Card FREE · Limit one per person |
+| Products Special | All Vital Products 15% OFF (código VITAL15 en el diseño de Canva; confirmar) |
+| Facial Special | Buy one, get one 50% OFF |
+| Dermaplaning Special | Buy one, get one 50% OFF |
+| CO2 Laser Special | For glowing holiday skin: $100 OFF one treatment with Dr. Sultan |
+
+Desde el 17/12 hasta el 23/12/2026. En Canva también aparece como "5 Days of Christmas Deals, December 17-23"
+(5 promos): confirmar el nombre final.
+
+**"Make Spirits Bright"** (IG): "For a limited time only, starting December 8, 2026. Purchase a $100 Aspire Gift
+Certificate for only $75*. *Terms and conditions apply." Fecha de fin no visible: **confirmar** antes de usarla.
+
+**Próximo / en preparación (Canva, confirmar antes de publicar):** "2027 Injectable Walk-In Days" con Dr. Farah T.
+Sultan, 9 AM-12 PM, viernes. Fechas legibles en la miniatura: Jan 22, Feb 5, Mar 5, Apr 23, May 7, Jun 11, Jul 16,
+Aug 20, Sep 17, Oct 29, Nov 12, Dec 3. Pedir el diseño final para confirmarlas.
+
+**Vencidas (no reutilizar):**
+- Black Friday Deals (Nov 23-30, 2026: Buy a $100 Gift Card, get a $50 bonus, código GET50);
+- September & October Special (PRX);
+- October Walk-in "Boo-tox".
 
 ---
 
@@ -320,8 +418,10 @@ composiciones y destinos de links.
 
 ## 9. Approved Designs
 Diseños aprobados: tienen prioridad sobre el Brand Kit y la web. Guardar acá la descripción (composición, fuentes,
-colores, qué funcionó). Las imágenes van en Drive, no en el repo. **Pendiente: pedir ejemplos de diseños previos
-aprobados** (stories educativas, promos, eventos, campañas estacionales).
+colores, qué funcionó). Las imágenes van en Drive, no en el repo.
+- 2026-12-08: se relevaron las miniaturas de los proyectos de Canva (promos, flash sales, Black Friday, Walk-In
+  Days, Before & After, reviews de Google). Su estilo está en la sección 3.
+- Pendiente: exportaciones en alta de 3-5 diseños favoritos (sobre todo stories educativas, que no aparecieron).
 
 ## 10. Client Feedback
 Notas de la persona o de Ellen, con fecha. Lo más reciente manda.
@@ -329,12 +429,14 @@ Notas de la persona o de Ellen, con fecha. Lo más reciente manda.
 | Fecha | De | Nota |
 |---|---|---|
 | 2026-12-08 | Persona | Perfil creado. Evitar tarjetas repetitivas y composiciones-plantilla; alternar estilos. |
+| 2026-12-08 | Persona | Envió IG, proyectos de Canva, páginas del equipo y Specials de la web, fuente Breathing y la carpeta de Drive. |
 
 ---
 
 ## Notas técnicas
 - Whisper prompt (videos):
-  - "Vitalogy Wellness & Med-Spa, Dr. Farah Sultan, Sydney, Nataliya, Anna, Homewood, Birmingham"
+  - "Vitalogy Wellness & Med-Spa, Dr. Farah Sultan, Sydney Whitlock, Nataliya Russo, Anna Bannister, Homewood"
+  - "Xeomin, RHA, Radiesse, SkinPen, exosomes, dermaplaning, IPL"
   - "HydraFacial, Pixel CO2, Helix, Virtue RF, PRX DermPerfexion, Exilis Ultra 360, Vanquish ME, Cellutone"
   - "Dysport, Restylane Kysse, Sculptra, DE|RIVE, Motus AZ+, GLP-1, BHRT, IV nutrition, Vital Bile, Resveratrol DTX"
 - Clips grandes: link de Drive compartido + curl desde `drive.usercontent.google.com` (ver CLAUDE.md).
