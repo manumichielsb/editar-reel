@@ -1,0 +1,27 @@
+{
+  "_nota": "K2: serif clásica (Playfair Display en gráficas; en videos dmserif es la más cercana que tiene la skill). Destacados en teal. Sin efectos de sonido.",
+  "captions": {
+    "font": "montserrat-b",
+    "emphFont": "dmserif",
+    "color": "#FFFFFF",
+    "emphColor": "#48B0B3",
+    "emphBox": null,
+    "case": "asis",
+    "emphCase": "asis",
+    "emphItalic": true,
+    "shadow": "soft",
+    "anim": "soft",
+    "emphSfx": null,
+    "size": 76,
+    "emphSize": 96,
+    "y": 1250,
+    "curve": 0,
+    "tilt": 0,
+    "sparkles": false,
+    "emphStickers": null
+  },
+  "titleFont": "dmserif",
+  "autoZoom": false,
+  "grade": null,
+  "sfx": {"gain": 0}
+}
