@@ -17,3 +17,4 @@ clientes/**/*.wav
 clientes/**/*.mp3
 clientes/**/clips/
 clientes/**/renders/
+!clientes/*/config.json

@@ -1,0 +1,13 @@
+{
+  "name": "Sean R. Whitworth | Divorce and Family Law",
+  "instagram": "lawofficesofseanwhitworth",
+  "clipsDir": "~/reel-clips/sean-whitworth",
+  "projectsDir": "~/reel-edits/sean-whitworth",
+  "colors": {
+    "caption": "#FFFFFF",
+    "accents": ["#00287F", "#001973", "#5E5E5E", "#000000"]
+  },
+  "hdrExposure": 0.62,
+  "whisperModel": "small",
+  "language": "en"
+}

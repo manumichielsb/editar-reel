@@ -1,0 +1,4 @@
+{"name": "Vitalogy Wellness & Med-Spa", "instagram": "", "clipsDir": "~/reel-clips/vitalogy-wellness",
+ "projectsDir": "~/reel-edits/vitalogy-wellness", "colors": {"caption": "#FFFFFF",
+ "accents": ["#4C4768", "#7F5A85", "#9B5780", "#D2C1D4", "#C3E187"]}, "hdrExposure": 0.62,
+ "whisperModel": "small", "language": "en"}
