@@ -486,6 +486,26 @@ Recetas que funcionaron en las stories:
     cuadro con `clientes/herramientas/render_stories_video.js` (30 fps, H.264, unos 15 s por story).
   - Ojo: si una foto no cubre todo el fondo, extenderla detrás del panel que sube, para que no aparezca un bloque vacío
     en el primer cuadro.
+- **Estilo v2 "editorial cinematográfico" (APROBADO 8 dic 2026; reemplaza el movimiento de arriba).** La v1 fue
+  rechazada por "básica, tipo Canva".
+  - Tipografía: Instrument Serif (OFL, Fontsource) en títulos grandes, mezclando recta e *itálica*; Montserrat 600 en
+    mayúsculas espaciadas (0.32em) para etiquetas. Breathing sigue sin licencia comercial.
+  - Profundidad: recorte de la persona (rembg `birefnet-portrait`, en un venv aparte del scratchpad) con una palabra
+    gigante DETRÁS de la cabeza y otra palabra adelante. Arco de color detrás del recorte, con la cabeza asomando
+    por arriba. En las fotos de consulta, recortar solo a Dr. Sultan (sin la paciente).
+  - Fondo: degradé radial plum/ink, blobs desenfocados que derivan, viñeta, grano de película a 12 fps y un brillo
+    diagonal que cruza una vez.
+  - Movimiento con GSAP (timeline pausada + `window.seek`):
+    - letras y palabras que suben desde máscaras (SplitText; agrandar las máscaras para que no se corten las
+      itálicas);
+    - recorte que entra desenfocado y se enfoca;
+    - acercamiento lento de toda la escena (1.1 → 1) y parallax;
+    - trazos lima dibujados (DrawSVG); el círculo se calcula sobre las letras reales;
+    - tarjetas de vidrio esmerilado;
+    - flecha "Tap the link" que rebota.
+  - Ritmo: cada pregunta o frase corta, como mínimo 1.6 s en pantalla (feedback: "pasan muy rápido"). Las stories
+    van de 9 a 14 s.
+  - Fuente: `<fecha>-<tema>/v2/stories-v2.html` (local).
 
 ## 9. Approved Designs
 Diseños aprobados: tienen prioridad sobre el Brand Kit y la web. Guardar acá la descripción (composición, fuentes,
@@ -502,6 +522,7 @@ Notas de la persona o de Ellen, con fecha. Lo más reciente manda.
 | 2026-12-08 | Persona | Perfil creado. Evitar tarjetas repetitivas y composiciones-plantilla; alternar estilos. |
 | 2026-12-08 | Persona | Envió IG, proyectos de Canva, páginas del equipo y Specials de la web, fuente Breathing y la carpeta de Drive. |
 | 2026-12-08 | Persona | "Make Spirits Bright": no usar. VITAL15 confirmado. Todos los tratamientos extra de la web siguen vigentes. Envió las URLs de Specials, la tienda, PatientFi, Cherry, el sorteo y el newsletter, los logos (vertical y para fondo oscuro) y el calendario 2027 de Walk-In Days. |
+| 2026-12-08 | Persona | Stories animadas v1: "muy básicas, tipo Canva". La v2 editorial cinematográfica gustó. Correcciones: el círculo debe quedar justo sobre la palabra, y las preguntas no pueden pasar tan rápido. |
 
 ---
 
