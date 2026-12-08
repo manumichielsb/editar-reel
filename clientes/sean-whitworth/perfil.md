@@ -122,4 +122,13 @@ Guía general: `clientes/estilos/estilo-c-editorial.md`. Con el branding de Sean
   Banner azul con la pregunta al principio (`y` 960; sacar de `captions.json` los subtítulos que repite),
   etiqueta de sección arriba a la derecha (`y` 236, no toca la cabeza en plano abierto), pasos numerados en `y`
   860-1120 cuando enumera (cosas que dice él, 1-4 palabras).
-- Video horizontal 4K (3840x2160): zoom 1.0 (cx 0.47, cy 0.5) y 1.3 (cx 0.47, cy 0.40) alternados.
+- Video horizontal 4K (3840x2160): zoom 1.15 (cx 0.47, cy 0.40) y 1.3 (cx 0.47, cy 0.36) alternados: el recorte
+  pegado arriba deja la cabeza más abajo y hay lugar para la etiqueta.
+- **Nada encima de Sean** (feedback dic. 2026): la etiqueta compacta en `y` 220 tiene que quedar por ARRIBA de la
+  cabeza con aire, en todos los planos; los pasos numerados debajo del mentón (`y` 985 en adelante). Confirmar
+  en capturas de cada encuadre.
+
+## Las preguntas de la entrevista NO se escuchan
+Las preguntas que hace la persona detrás de cámara (o que Sean repite al principio) son solo referencia: nunca van
+en el audio. El reel arranca en la respuesta de Sean (o en la parte de la pregunta que él mismo dice como gancho, si
+la persona lo pide). La pregunta puede ir escrita en pantalla (banner o gancho).

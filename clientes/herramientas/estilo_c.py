@@ -42,8 +42,8 @@ css = faces + f"""
 .ec-eb{{font-family:'Montserrat',sans-serif;font-weight:700;font-size:24px;letter-spacing:.22em;
   text-transform:uppercase;color:var(--ec-ink)}}
 .ec-label{{right:100px;max-width:800px;white-space:nowrap;background:var(--ec-cream);border:2px solid var(--ec-ink);border-radius:22px;
-  padding:20px 30px 22px;box-shadow:0 18px 44px rgba(0,0,0,.30)}}
-.ec-label .ec-tt{{font-family:{S};font-weight:600;font-size:66px;line-height:1.0;color:var(--ec-ink);margin-top:8px}}
+  padding:12px 26px 12px;box-shadow:0 18px 44px rgba(0,0,0,.30)}}
+.ec-label .ec-tt{{font-family:{S};font-weight:600;font-size:60px;line-height:1.0;color:var(--ec-ink);margin-top:4px}}
 .ec-label .ec-sb{{font-family:'Montserrat',sans-serif;font-weight:500;font-size:25px;color:var(--ec-gray);margin-top:6px}}
 .ec-banner{{left:60px;right:120px;background:var(--ec-ink);border-radius:26px;padding:34px 40px 40px;text-align:center;
   box-shadow:0 24px 60px rgba(0,0,0,.40)}}
