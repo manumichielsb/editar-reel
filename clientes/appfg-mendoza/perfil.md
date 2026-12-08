@@ -9,7 +9,11 @@ máquina (`~/reel-assets/appfg-mendoza/referencias/`).
 
 ## Institución
 - APPFG Mendoza: psicoanálisis vincular, formación profesional, clínica de parejas, familias y grupos, abordajes
-  institucionales. Mendoza, Argentina. Web: www.parejafamiliagrupo.org.ar
+  institucionales. Mendoza, Argentina. Web: www.parejafamiliagrupo.org.ar · Instagram: @appfg_mendoza
+- Destacados del perfil: Jornadas, Nosotros, Qué hacemos, Info, Literatura, Seminarios, Cine & series.
+- Carrusel fijado de la Formación 2027 (aprobado): portada "Inscripciones Abiertas *2027*" (Bodoni malva, 2027 en
+  itálica taupe, línea fina) + banda malva "Inicio de la formación: abril 2027"; slide 2 foto arriba con borde ondulado
+  beige y "Una formación para profundizar en el campo de los *vínculos*"; slide 3 datos + banda de inscripciones + teléfono.
 - Transmitir: seriedad y trayectoria, calidez, formación académica, encuentro e intercambio, pensamiento clínico,
   pertenencia institucional. **No** es una empresa, ni coaching, ni marca de bienestar.
 - Público: profesionales de psicología y psicoanálisis; graduados en Ciencias Sociales, Humanísticas y de la Salud;
@@ -92,6 +96,5 @@ celular, aire entre elementos, sin emojis/íconos/decoración, fotos naturales, 
 correctos. Si algo falla, corregir antes de entregar.
 
 ## Pendiente de confirmar
-- Usuario de Instagram de APPFG.
 - Certificación y avales del posgrado (no publicar hasta confirmar).
 - Si los mails de formación y de secretaría científica siguen vigentes para piezas nuevas (no se guardan acá).
