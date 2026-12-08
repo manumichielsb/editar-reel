@@ -110,3 +110,16 @@ Elegir uno por reel y alternar; el **estilo B es el que más le gustó** (dic. 2
   final de "matters" quedaban cortados. Antes de fijar cada `out`, medir el volumen cada 20 ms en el original
   (RMS de ventanas de 320 muestras a 16 kHz) y cortar en el primer valle de menos de -35 dB después de la palabra,
   sin agarrar la siguiente. Al final del reel, dejar que la última palabra se apague entera.
+
+### Estilo C: "editorial" (ejemplos de referencia de un med spa, dic. 2026)
+Guía general: `clientes/estilos/estilo-c-editorial.md`. Con el branding de Sean:
+- Tarjetas crema `#F7F4EE` con tinta azul marino `#00287F`, bajadas en gris `#5E5E5E`; tono claro `#C9D6F2` solo
+  dentro del banner azul. Serif: **Cormorant Garamond** 600 / 600 itálica (la de su web; Fontsource, OFL), copiar
+  los `.woff2` a `<proyecto>/assets/fonts/`.
+- Subtítulos Montserrat blancos 76 px en `y` 1330 (las tarjetas van arriba), sin píldora: el destacado en serif
+  itálica blanca (`emphBox` null, `emphItalic` true, `emphCase` asis). `autoZoom` false, sin íconos ni sonidos.
+- `estilo_c.json` en el proyecto + `python3 clientes/herramientas/estilo_c.py <proyecto>` después de cada `build.py`.
+  Banner azul con la pregunta al principio (`y` 960; sacar de `captions.json` los subtítulos que repite),
+  etiqueta de sección arriba a la derecha (`y` 236, no toca la cabeza en plano abierto), pasos numerados en `y`
+  860-1120 cuando enumera (cosas que dice él, 1-4 palabras).
+- Video horizontal 4K (3840x2160): zoom 1.0 (cx 0.47, cy 0.5) y 1.3 (cx 0.47, cy 0.40) alternados.
