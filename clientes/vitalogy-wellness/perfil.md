@@ -506,6 +506,15 @@ Recetas que funcionaron en las stories:
   - Ritmo: cada pregunta o frase corta, como mínimo 1.6 s en pantalla (feedback: "pasan muy rápido"). Las stories
     van de 9 a 14 s.
   - Fuente: `<fecha>-<tema>/v2/stories-v2.html` (local).
+- **Serie Reviews (8 dic 2026, 6 stories animadas en estilo v2):**
+  - Composiciones: puntaje con contador, cita con Dr. Sultan en el arco, cita sobre la foto del equipo, cita solo
+    tipográfica sobre crema, cita en tarjeta de vidrio y cierre "See it for yourself".
+  - Fuente de las reseñas: la página pública https://vitalogywellness.com/reviews/ (plugin de reseñas de la web;
+    4.95 de promedio, 232 reseñas). Citar textual, recortando solo con "…".
+  - Firma: solo la inicial, más "Patient review" y mes/año (falta que la persona confirme si se pueden usar
+    nombres).
+  - Elegir reseñas sobre la experiencia (trato, laboratorio, que no te apuren). Evitar las que prometen resultados
+    médicos (p. ej. bajar de peso "permanently").
 
 ## 9. Approved Designs
 Diseños aprobados: tienen prioridad sobre el Brand Kit y la web. Guardar acá la descripción (composición, fuentes,
