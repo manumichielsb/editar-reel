@@ -95,6 +95,13 @@ Paleta oficial, tipografías de marca, look editorial, datos confirmados, títul
 celular, aire entre elementos, sin emojis/íconos/decoración, fotos naturales, texto breve, nombres/fechas/contacto
 correctos. Si algo falla, corregir antes de entregar.
 
+## Historial de piezas
+- **2026-12-09, Formación 2027**: 4 stories (inscripciones abiertas / dirigida a / así es la cursada / hasta el 5 de
+  marzo + contacto) y carrusel de 5 (portada "Cohorte 2027" en Allura / qué articula / la cursada / dirigida a,
+  fondo malva / cierre con fecha y contacto). Fondo beige con velo y formas orgánicas, Bodoni Moda + Montserrat,
+  banda malva a sangre izquierda. Fuente local: `~/reel-edits/appfg-mendoza/disenos/2026-12-09-formacion-2027/`
+  (`piezas.html` + `render.js` → PNG). También: 5 reels de la presentación de "Lecturas de Spinoza".
+
 ## Pendiente de confirmar
 - Certificación y avales del posgrado (no publicar hasta confirmar).
 - Si los mails de formación y de secretaría científica siguen vigentes para piezas nuevas (no se guardan acá).
