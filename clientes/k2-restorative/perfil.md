@@ -142,10 +142,17 @@ tabla). Después de la fecha de cada día, la promo vence: no reutilizarla.
   - Truco de la tragamonedas: Playfair usa números old-style, que bajan de la línea; dejar un margen entre los
     dígitos de la tira para que no asomen.
 
+- **2026-12-09, story animada general "ONDA PRO"** (MP4, 10 s, sin Navidad ni promo: la persona aclaró que no
+  todo es de los 12 días). Copy solo del cliente: "ONDA PRO", "Contouring and Cellulite Reduction", "Sculpt Your
+  Shape" + eyebrow "Body Contouring", botón "Book Today" y pie estándar. Visual: ondas teal y doradas animadas
+  (onda = wave), sin adornos navideños. Fuente local: `~/reel-edits/k2-restorative/disenos/2026-12-09-onda-pro/v1/`.
+  La web k2medicine.com no es accesible desde la nube: no hay copy oficial de beneficios de ONDA PRO.
+
 ## 6. Feedback de la persona
 | Fecha | Nota |
 |---|---|
 | 2026-12-08 | "No quiero una story estática": las stories van animadas. |
+| 2026-12-09 | Piezas de tratamiento ≠ promos: si pide una story "sobre X", es general (sin 12 Days, sin precio). |
 | 2026-12-08 | La v1 era lenta ("aparecen los elementos muy de a poco"). Todo tiene que estar en pantalla a los ~6.5 s; story de ~10 s. Ritmo de entradas: ~1.65× más rápido que la v1. |
 
 ## 7. Pendientes para pedir
