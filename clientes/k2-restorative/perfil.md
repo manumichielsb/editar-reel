@@ -148,6 +148,14 @@ tabla). Después de la fecha de cada día, la promo vence: no reutilizarla.
   (onda = wave), sin adornos navideños. Fuente local: `~/reel-edits/k2-restorative/disenos/2026-12-09-onda-pro/v1/`.
   La web k2medicine.com no es accesible desde la nube: no hay copy oficial de beneficios de ONDA PRO.
 
+- **2026-12-09, reel "ONDA PRO" (43 s)**: la Dra. Kulback hablando + b-roll del tratamiento + before/after con
+  barrido (fondo berenjena, tag BEFORE / AFTER · N SESSION, crédito de cada foto + "Results may vary."), chips
+  "What it treats" y "The best part", "How it works" y cierre crema con CTA. Pedido de la persona: "creativo, que se
+  vean resultados y acción, que explique qué es, para qué sirve y cómo funciona". Videos y fotos: en Drive de la
+  doctora (pedir links); local en `~/reel-clips/k2-restorative/onda-pro/` y `~/reel-assets/k2-restorative/onda-pro-ba/`.
+  Créditos: fotos Cartessa = "Images courtesy of Cartessa Provider Network"; fotos propias = "© Dr. Pamela Kulback".
+  El b-roll del tratamiento tiene carteles de otros tratamientos (P-Shot) arriba: recortar.
+
 ## 6. Feedback de la persona
 | Fecha | Nota |
 |---|---|
