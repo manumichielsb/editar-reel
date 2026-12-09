@@ -9,3 +9,7 @@ carpetas de clips y proyectos). Claude además lee `perfil.md` y aplica `reel-de
 | Carpeta | Cliente |
 |---|---|
 | `sean-whitworth` | The Law Offices of Sean R. Whitworth (Divorce and Family Law, Marietta GA) |
+| `vitalogy-wellness` | Vitalogy Wellness & Med-Spa (med spa y medicina funcional, Homewood AL): videos estilo C y piezas estáticas PNG |
+| `k2-restorative` | K2 Restorative Medicine & Med Spa (med spa, Birmingham AL): stories animadas de promos |
+| `appfg-mendoza` | APPFG Mendoza (asociación de psicoanálisis vincular, Mendoza): posts, carruseles, historias y flyers editoriales |
+| `estilos/` | Estilos de edición generales sin branding (estilo C "Editorial cards") |

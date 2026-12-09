@@ -1,0 +1,27 @@
+{
+  "_nota": "Estilo C (editorial) adaptado a Vitalogy. emphFont dmserif italic hasta tener la fuente Breathing. Tarjetas: ver perfil.md sección 3.",
+  "captions": {
+    "font": "montserrat-b",
+    "emphFont": "dmserif",
+    "color": "#FFFFFF",
+    "emphColor": "#FFFFFF",
+    "emphBox": null,
+    "case": "asis",
+    "emphCase": "asis",
+    "emphItalic": true,
+    "shadow": "soft",
+    "anim": "soft",
+    "emphSfx": null,
+    "size": 78,
+    "emphSize": 98,
+    "y": 1250,
+    "curve": 0,
+    "tilt": 0,
+    "sparkles": false,
+    "emphStickers": null
+  },
+  "titleFont": "dmserif",
+  "autoZoom": false,
+  "grade": null,
+  "sfx": {"gain": 0}
+}

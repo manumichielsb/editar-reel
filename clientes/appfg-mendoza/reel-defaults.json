@@ -1,0 +1,27 @@
+{
+  "_nota": "APPFG: editorial y sobrio. Subtítulos blancos en Montserrat; la palabra clave en serif itálica (dmserif, lo más cercano a Bodoni que tiene la skill) en crema. Sin sonidos, sin íconos, sin zoom automático.",
+  "captions": {
+    "font": "montserrat-m",
+    "emphFont": "dmserif",
+    "color": "#FFFFFF",
+    "emphColor": "#E6DECD",
+    "emphBox": null,
+    "case": "asis",
+    "emphCase": "asis",
+    "emphItalic": true,
+    "shadow": "soft",
+    "anim": "soft",
+    "emphSfx": null,
+    "size": 74,
+    "emphSize": 94,
+    "y": 1250,
+    "curve": 0,
+    "tilt": 0,
+    "sparkles": false,
+    "emphStickers": null
+  },
+  "titleFont": "dmserif",
+  "autoZoom": false,
+  "grade": null,
+  "sfx": {"gain": 0}
+}
