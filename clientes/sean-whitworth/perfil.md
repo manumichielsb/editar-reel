@@ -134,13 +134,19 @@ en el audio. El reel arranca en la respuesta de Sean (o en la parte de la pregun
 la persona lo pide). La pregunta puede ir escrita en pantalla (banner o gancho).
 
 ## Stories animadas (preferidas, dic. 2026)
-- La persona NO quiere stories de solo texto: siempre con video o fotos de Sean, animadas (MP4 1080x1920, 9-10 s),
-  como las de Vitalogy y K2. Fuente: carpeta de Drive del cliente (fotos profesionales en el despacho, b-roll de
+- La persona NO quiere stories de solo texto: siempre con video o fotos de Sean, animadas (MP4 1080x1920),
+  como las de Vitalogy y K2. **Si Sean aparece hablando, se tiene que escuchar** (con subtítulos): nunca usar video
+  de Sean hablando sin su audio; para stories mudas usar sus fotos. Sacar el audio de sus respuestas grabadas sobre
+  el tema (carpeta de Drive del cliente), nunca de charlas de detrás de cámara. Fuente: carpeta de Drive del cliente (fotos profesionales en el despacho, b-roll de
   Sean en su escritorio, el cartel de la oficina). No usar fotos o videos donde se vean clientes u otras personas.
 - Técnica: videos recortados a 1080x1920 en H.264 con `-g 1` (cada cuadro es clave, el seek es exacto), página con
   GSAP y `window.seek` asíncrono que sincroniza los `<video>`; un `render.js` propio que espera el seek en cada cuadro.
 - Look: Sean en video arriba, degradé azul marino abajo con el título serif (Cormorant) y gráficos que explican
   (calendario, tarjetas, checklist, barra de edades, sello), pie con logo blanco y "Free consultation · (770) 415-8500".
+
+- En el b-roll de detrás de cámara Sean dijo que no quiere promocionar "free consultations" para reunirse con él:
+  en las stories el pie dice "(770) 415-8500 · seanwhitworth.com" (confirmar con la persona antes de volver a poner
+  "Free consultation").
 
 ## Stories gráficas (PNG)
 - Look: crema `#F7F4EE` + azul marino `#00287F`, títulos Cormorant Garamond 600 con itálica `#3C5FB0`, texto
