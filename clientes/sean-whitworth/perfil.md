@@ -132,3 +132,12 @@ Guía general: `clientes/estilos/estilo-c-editorial.md`. Con el branding de Sean
 Las preguntas que hace la persona detrás de cámara (o que Sean repite al principio) son solo referencia: nunca van
 en el audio. El reel arranca en la respuesta de Sean (o en la parte de la pregunta que él mismo dice como gancho, si
 la persona lo pide). La pregunta puede ir escrita en pantalla (banner o gancho).
+
+## Stories gráficas (PNG)
+- Look: crema `#F7F4EE` + azul marino `#00287F`, títulos Cormorant Garamond 600 con itálica `#3C5FB0`, texto
+  Montserrat, números en DM Serif Display (los números de Cormorant salen "old-style" y se ven desparejos).
+  Pie azul con el logo blanco, "Free consultation · (770) 415-8500" y "General information only, not legal advice."
+- Contenido: solo lo que dice su blog (seanwhitworth.com/blog), sin precios.
+- Dic. 2026 (del blog): custodia (mamás no tienen ventaja, legal vs. physical, preferencia del hijo 14+ / 11-13),
+  custodia en las fiestas en Cobb (plan de crianza, Navidad cae viernes, "winter break", cambios por escrito),
+  preguntas para elegir abogado.
