@@ -156,3 +156,15 @@ la persona lo pide). La pregunta puede ir escrita en pantalla (banner o gancho).
 - Dic. 2026 (del blog): custodia (mamás no tienen ventaja, legal vs. physical, preferencia del hijo 14+ / 11-13),
   custodia en las fiestas en Cobb (plan de crianza, Navidad cae viernes, "winter break", cambios por escrito),
   preguntas para elegir abogado.
+
+## Videos de YouTube (horizontal 1920x1080)
+- Material: sus respuestas grabadas con 2 cámaras (frontal 4K horizontal + lateral 4K **vertical**, rotada -90 en
+  los metadatos). Sincronizar por audio (en "Children - Can I change the parenting schedule later" la lateral va 0,62 s
+  antes). Audio siempre de la cámara frontal.
+- Planos: frontal abierto, frontal cerrado (Sean a la izquierda, tarjeta de la pregunta a la derecha) y lateral
+  recortada a 16:9; nunca el mismo plano en dos tomas seguidas. Se cortan "uh/um", repeticiones y la voz de la entrevistadora.
+- Gráfica: intro de 4 s con su foto, tarjeta azul por pregunta, chip del capítulo arriba a la izquierda, ideas clave
+  arriba a la derecha, subtítulos abajo con destacados en píldora azul, logo de agua, cierre con teléfono y web.
+  Entregar también el .srt y los capítulos para la descripción. Audio a -14 LUFS.
+- Cuando Sean pide repetir una respuesta (p. ej. por el tema de abuso en "Can I refuse visitation"), usar la toma
+  nueva, nunca la que él descartó.
