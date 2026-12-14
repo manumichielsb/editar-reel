@@ -1,0 +1,4 @@
+{"name": "Infinity Med Spa of Georgia", "instagram": "infinitymedspaga", "clipsDir": "~/reel-clips/infinity-med-spa",
+ "projectsDir": "~/reel-edits/infinity-med-spa", "colors": {"caption": "#FFFFFF",
+ "accents": ["#BF2971", "#F9DBDC", "#293036", "#BCC5CC", "#D56F91"]}, "hdrExposure": 0.62,
+ "whisperModel": "small", "language": "en"}

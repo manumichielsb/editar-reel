@@ -1,0 +1,27 @@
+{
+  "_nota": "Infinity: Montserrat (Brand Kit) en subtítulos, destacados en píldora magenta #BF2971 con letra blanca. Sin efectos de sonido.",
+  "captions": {
+    "font": "montserrat-b",
+    "emphFont": "montserrat-b",
+    "color": "#FFFFFF",
+    "emphColor": "#BF2971",
+    "emphBox": "pill",
+    "case": "asis",
+    "emphCase": "upper",
+    "emphItalic": false,
+    "shadow": "soft",
+    "anim": "soft",
+    "emphSfx": null,
+    "size": 74,
+    "emphSize": 84,
+    "y": 1250,
+    "curve": 0,
+    "tilt": 0,
+    "sparkles": false,
+    "emphStickers": null
+  },
+  "titleFont": "dmserif",
+  "autoZoom": false,
+  "grade": null,
+  "sfx": {"gain": 0}
+}

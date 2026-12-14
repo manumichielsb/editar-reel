@@ -13,3 +13,4 @@ carpetas de clips y proyectos). Claude además lee `perfil.md` y aplica `reel-de
 | `k2-restorative` | K2 Restorative Medicine & Med Spa (med spa, Birmingham AL): stories animadas de promos |
 | `appfg-mendoza` | APPFG Mendoza (asociación de psicoanálisis vincular, Mendoza): posts, carruseles, historias y flyers editoriales |
 | `estilos/` | Estilos de edición generales sin branding (estilo C "Editorial cards") |
+| `infinity-med-spa` | Infinity Med Spa of Georgia (boutique med spa, Douglasville GA): reels; perfil completo en el repo social-media-design |
