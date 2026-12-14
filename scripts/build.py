@@ -360,7 +360,7 @@ def caption_css(st):
             '.cap.arc .cap-in{display:block}\n'
             f'.arcsvg{{position:absolute;left:0;top:0;overflow:visible{";filter:drop-shadow(" + sh + ")" if sh else ""}}}\n'
             '.arcsvg text{white-space:pre}.arcsvg tspan{fill:currentColor}\n'
-            '.pill{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:0 0.24em;padding:0.12em 0.42em 0.18em;'
+            '.pill{display:inline-flex;flex-wrap:nowrap;white-space:nowrap;justify-content:center;gap:0 22px;padding:10px 34px 14px;'
             'border-radius:9999px;box-shadow:0 24px 48px -16px rgba(20,28,56,.45)}\n'
             '.pill .w{color:inherit !important;text-shadow:none}\n')
     return css
