@@ -105,3 +105,9 @@ correctos. Si algo falla, corregir antes de entregar.
 ## Pendiente de confirmar
 - Certificación y avales del posgrado (no publicar hasta confirmar).
 - Si los mails de formación y de secretaría científica siguen vigentes para piezas nuevas (no se guardan acá).
+
+## Captions de reels
+- Cada reel se entrega con su caption. Gancho tomado de lo que se dice en el fragmento (no siempre una pregunta),
+  2-3 párrafos cortos, mencionar que es un fragmento de la presentación de "Lecturas de Spinoza" (María Laura Méndez y
+  Pablo Farneda, Ediciones Conjunto), CTA suave, sin emojis o uno, 4-5 hashtags. Nunca poner en boca de alguien una
+  frase que no dijo: si en el fragmento hablan las dos, no atribuir.

@@ -13,3 +13,5 @@
   `snap.py` a veces no dibuja las píldoras de los destacados: confirmá en un cuadro del render real.
 - Entregas en 1080x1920: `render --resolution portrait` (más rápido que 4K en la nube); el aviso de 4K de
   `check.py` es esperado.
+- Todo reel o video de YouTube se entrega **siempre con su caption** listo para pegar (Instagram: texto + CTA +
+  hashtags según el perfil del cliente; YouTube: título, descripción y capítulos). Nunca mandes el MP4 solo.
