@@ -74,7 +74,7 @@ Perfil de marca para `/editar-reel`. Solo branding y reglas de edición: **nunca
 Al entregar cada reel, proponer el texto de la publicación siguiendo `captions-instagram.md`.
 
 ## Estilos para alternar (que los reels no se vean iguales)
-Elegir uno por reel y alternar; el **estilo B es el que más le gustó** (dic. 2026): usarlo por defecto.
+**Usar el estilo C ("editorial") por defecto** (dic. 2026): es el que la persona pidió para los reels de Sean, como los ejemplos de referencia de un med spa. Un reel en estilo B (dic. 2026) fue rechazado: "no es el estilo que habíamos estado haciendo". Los estilos A y B quedan solo si la persona los pide.
 
 ### Estilo A: "clásico"
 - Título gancho en DM Serif blanco arriba de la cabeza; secciones con `title` serif.
