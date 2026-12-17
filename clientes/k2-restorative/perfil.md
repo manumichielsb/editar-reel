@@ -118,6 +118,14 @@ carpeta de Drive de K2 (pedir el link a la persona; no guardarlo acá) y localme
 | 11 | Lun 21 dic | The Skin Renewal Everyone Is Talking About | Toskani Salmon PDRN Mesoneedling. Only $350. A $500 Value | $350 SALMON PDRN / $150 YOU SAVE · SAVE |
 | 12 | Mar 22 dic | End the Season Glowing | Buy a HydraFacial Package of 3, Get a FREE Dermaplane With Each Treatment. A $225 Value | 3 HYDRAFACIALS / 3 DERMAPLANES · FREE |
 
+**Year-End Flash Sale (Restylane), 28–30 dic 2026** (brief de Ellen, 17 dic 2026). Nombre oficial: "YEAR-END FLASH
+SALE". Oferta: "Buy one syringe of any Restylane filler and get the second syringe 50% OFF." Fechas: December 28, 29 &
+30, 2026 (lun–mié). Mensaje extra: "Last Sale Before 2027". La imagen de referencia de Ellen NO se usa en Instagram
+(solo referencia). No decir que la 2.ª jeringa es gratis ni sumar condiciones. Entregas: web/email (21 dic), reel
+(26 dic), 2 stories (27 dic, la 2.ª con espacio libre abajo para el link sticker), post de FB 1200x900 (27 dic), GBP
+1200x900 (28 dic). Identidad de campaña: fondo berenjena, marcos dorados finos, medallón dorado "2ND SYRINGE 50% OFF",
+cinta teal con la fecha, Playfair Display + Jost (sans) para datos.
+
 Pie común: "Call 205-255-1232 to Book or Prepay · 3536 Vann Road, Birmingham, Alabama 35235 · Same-Day Appointments
 Based on Availability, or Prepay and Schedule Later. · K2MEDICINE.COM". Día 1 y día 8 tienen pie propio (ver la
 tabla). Después de la fecha de cada día, la promo vence: no reutilizarla.
