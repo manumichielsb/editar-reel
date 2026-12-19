@@ -543,6 +543,7 @@ Notas de la persona o de Ellen, con fecha. Lo más reciente manda.
 | 2026-12-08 | Persona | Perfil creado. Evitar tarjetas repetitivas y composiciones-plantilla; alternar estilos. |
 | 2026-12-08 | Persona | Envió IG, proyectos de Canva, páginas del equipo y Specials de la web, fuente Breathing y la carpeta de Drive. |
 | 2026-12-08 | Persona | "Make Spirits Bright": no usar. VITAL15 confirmado. Todos los tratamientos extra de la web siguen vigentes. Envió las URLs de Specials, la tienda, PatientFi, Cherry, el sorteo y el newsletter, los logos (vertical y para fondo oscuro) y el calendario 2027 de Walk-In Days. |
+| 2026-12-19 | Persona | Stories: no apretar el texto debajo del título ni dejar mucho vacío abajo. Texto más grande y repartido hasta ~y 1650; dejar solo un espacio chico para el sticker de link. Los bloques (tarjetas de fecha, etc.) centrados en el espacio libre, sin pegarse a la foto. Si una story queda simple, sumar contenido útil (p. ej. pasos del quiz). |
 | 2026-12-08 | Persona | Stories animadas v1: "muy básicas, tipo Canva". La v2 editorial cinematográfica gustó. Correcciones: el círculo debe quedar justo sobre la palabra, y las preguntas no pueden pasar tan rápido. |
 
 ---
