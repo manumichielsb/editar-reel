@@ -12,5 +12,6 @@ carpetas de clips y proyectos). Claude además lee `perfil.md` y aplica `reel-de
 | `vitalogy-wellness` | Vitalogy Wellness & Med-Spa (med spa y medicina funcional, Homewood AL): videos estilo C y piezas estáticas PNG |
 | `k2-restorative` | K2 Restorative Medicine & Med Spa (med spa, Birmingham AL): stories animadas de promos |
 | `appfg-mendoza` | APPFG Mendoza (asociación de psicoanálisis vincular, Mendoza): posts, carruseles, historias y flyers editoriales |
+| `curva-c-pilates` | Curva C Pilates Studio (estudio de Pilates reformer, Maipú, Mendoza): reels de humor/POV, historias y posts |
 | `estilos/` | Estilos de edición generales sin branding (estilo C "Editorial cards") |
 | `infinity-med-spa` | Infinity Med Spa of Georgia (boutique med spa, Douglasville GA): reels; perfil completo en el repo social-media-design |

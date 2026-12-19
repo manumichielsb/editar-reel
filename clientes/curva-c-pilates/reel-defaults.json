@@ -1,0 +1,28 @@
+{
+  "_nota": "Curva C: cálido y cercano. Subtítulos blancos en Montserrat Medium; la palabra clave en serif (dmserif, lo más cercano a Luxia que tiene la skill) sobre píldora taupe, como los textos con caja taupe de sus reels. Sin sonidos ni stickers; sin zoom automático.",
+  "captions": {
+    "font": "montserrat-m",
+    "emphFont": "dmserif",
+    "color": "#FFFFFF",
+    "emphColor": "#8C7D6A",
+    "emphBox": "pill",
+    "case": "asis",
+    "emphCase": "asis",
+    "emphItalic": false,
+    "shadow": "soft",
+    "anim": "soft",
+    "emphSfx": null,
+    "size": 74,
+    "emphSize": 92,
+    "y": 1250,
+    "curve": 0,
+    "tilt": 0,
+    "sparkles": false,
+    "emphStickers": null
+  },
+  "titleFont": "dmserif",
+  "autoZoom": false,
+  "grade": "calido",
+  "gradeAmount": 0.4,
+  "sfx": {"gain": 0}
+}
